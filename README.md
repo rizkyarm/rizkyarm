@@ -40,7 +40,6 @@
       <ul>
         <li><strong>Android Security:</strong> Native root-detection and integrity checks with Kotlin &amp; C++ JNI</li>
         <li><strong>Full-Stack Web:</strong> Scalable apps with Next.js frontend and Nest.js backend</li>
-        <li><strong>Creative &amp; Design:</strong> UI/UX in Figma, video editing in Premiere Pro &amp; After Effects</li>
       </ul>
     </td>
   </tr>
