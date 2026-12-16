@@ -40,7 +40,7 @@
       <ul>
         <li><strong>Android Security:</strong> Native root-detection and integrity checks with Kotlin &amp; C++ JNI</li>
         <li><strong>Full-Stack Web:</strong> Scalable apps with Next.js frontend and Nest.js backend</li>
-        <li><strong>Creative &amp; Design:</strong> UI/UX in Figma, video editing in Premiere Pro &amp; After Effects</li>
+        <li><strong>Creative &amp; Design:</strong> UI/UX in Figma, video editing in Premiere Pro </li>
       </ul>
     </td>
   </tr>
@@ -73,7 +73,6 @@
   <strong>Creative &amp; Workflow</strong><br/>
   <img src="https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=3ECF8E" alt="Figma"/>
   <img src="https://img.shields.io/badge/Premiere_Pro-161B22?style=flat-square&logo=adobepremierepro&logoColor=3ECF8E" alt="Adobe Premiere Pro"/>
-  <img src="https://img.shields.io/badge/After_Effects-161B22?style=flat-square&logo=adobeaftereffects&logoColor=3ECF8E" alt="Adobe After Effects"/>
   <img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=3ECF8E" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=3ECF8E" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=3ECF8E" alt="Firebase"/>
